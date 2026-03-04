@@ -1,0 +1,6 @@
+@DispatchApi_HostAddress = http://localhost:5127
+
+GET {{DispatchApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
